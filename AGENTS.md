@@ -2,7 +2,7 @@
 
 Instructions for agents working in this repository.
 
-`~/Code/amr/AGENTS.md` governs everything this file does not state. Where the
+`~/Code/personal/amr/AGENTS.md` governs everything this file does not state. Where the
 two conflict, the root file wins.
 
 ## Purpose
